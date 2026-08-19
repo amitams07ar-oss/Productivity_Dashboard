@@ -121,9 +121,13 @@ with col2:
     )
 
 with col3:
+    total_utilization_hours = (
+        summary["Total Utilization"] / 60
+    )
+
     st.metric(
-        "Total Utilization",
-        f"{summary['Total Utilization']:.2f}"
+        "Total Utilization (Hrs)",
+        f"{total_utilization_hours:,.2f}"
     )
 
 with col4:
